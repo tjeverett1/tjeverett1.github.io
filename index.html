@@ -1,246 +1,173 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-html {
-	scroll-behavior: smooth;
-}
-<html>
-	<head>
-		<title>Tessa Everett Portfolio</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tessa Everett’s technical writing and projects in applied machine learning, computer vision, and decision making.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Tessa Everett | Writing &amp; Projects</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-current="page">
+        <span class="monogram" aria-hidden="true">TE</span>
+        <span>Tessa Everett</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#writing">Writing</a>
+        <a href="#projects">Projects</a>
+      </nav>
+      <a class="profile-link" href="https://www.linkedin.com/in/tessa-everett/">LinkedIn <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-		<!-- Wrapper -->
-			<div id="wrapper" class="fade-in">
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow">AI &amp; Decision Making</p>
+        <h1 id="intro-title">Tessa Everett<span aria-hidden="true">.</span></h1>
+        <p class="hero-lead">I build and evaluate machine learning systems.</p>
+        <p class="hero-detail">Currently persuing an MEng in AI and Decision Making at MIT, my work spans computer vision, protein design, and cloud-based ML workflows.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#writing">Read my writing <span aria-hidden="true">↓</span></a>
+          <a class="hero-link" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-image">
+        <img src="images/portrait.jpeg" alt="Tessa Everett in front of the MIT Great Dome" width="900" height="1055" fetchpriority="high">
+        <figcaption>MIT <span aria-hidden="true">·</span> Cambridge, MA</figcaption>
+      </figure>
+    </section>
 
-				<!-- Intro -->
-					<div id="intro">
-						<h1>Tessa<br />
-						Everett</h1>
-						<p> AI and Decision Making at MIT <br> <a href="https://www.linkedin.com/in/tessa-everett/">@TessaEverett</a>.</p>
-						<ul class="actions">
-							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-						</ul>
-					</div>
+    <section id="writing" class="home-section" aria-labelledby="writing-title">
+      <header class="section-heading">
+        <h2 id="writing-title">Writing</h2>
+        <p>Essays and notes on machine learning, decision making, and rationality.</p>
+      </header>
+      <ul class="writing-list">
+        <li>
+          <a class="writing-entry" href="the-problem-of-the-priors.html">
+            <time class="eyebrow" datetime="2025-11-03">November 3, 2025</time>
+            <div>
+              <h3>The Problem of the Priors</h3>
+              <p>An essay for MIT’s AI and Rationality course on what makes a Bayesian prior rational.</p>
+            </div>
+            <span class="entry-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="writing-entry" href="protein_function.html">
+            <time class="eyebrow" datetime="2025-12-18">December 18, 2025</time>
+            <div>
+              <h3>Predicting Protein Function</h3>
+              <p>What a harder evaluation split revealed about what our model was learning.</p>
+            </div>
+            <span class="entry-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="writing-entry" href="Inference.html">
+            <time class="eyebrow" datetime="2025-06-20">June 20, 2025</time>
+            <div>
+              <h3>Inference-Time Scaling for 3D Diffusion Models</h3>
+              <p>Using adaptive sampling and a multimodal grader to improve 3D meshes.</p>
+            </div>
+            <span class="entry-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
 
-				<!-- Header -->
-					<header id="header">
-						<a href="#projects" class="logo">Projects</a>
-					</header>
+    <section id="projects" class="home-section" aria-labelledby="projects-title">
+      <header class="section-heading">
+        <h2 id="projects-title">Projects</h2>
+        <p>Research, coursework, and engineering projects.</p>
+      </header>
+      <div class="project-grid">
+        <article class="project-card project-card-wide">
+          <a class="project-link" href="protein_function.html">
+            <div class="project-image figure-preview">
+              <img src="images/protein_architecture.png" alt="" width="1837" height="1343" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">Biological ML · <time datetime="2025-12-18">December 18, 2025</time></p>
+              <h3>Protein Function Prediction</h3>
+              <p>Combined protein language model embeddings to predict Gene Ontology terms and tested how data splits affect generalization.</p>
+              <span class="entry-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li class="active"><a href="index.html">Main</a></li>
-							<li><a href="index.html#projects">Projects</a></li>
-						</ul>
-						<ul class="icons">
-							<li><a href="https://www.linkedin.com/in/tessa-everett/" class="icon brands fa-linkedin-in"><span class="label">linkedin</span></a></li>
-							<li><a href="https://github.com/tjeverett1" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
+        <article class="project-card project-card-wide">
+          <a class="project-link" href="Inference.html">
+            <div class="project-image figure-preview">
+              <img src="images/architectre1.jpg" alt="" width="1884" height="934" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">Generative AI · <time datetime="2025-06-20">June 20, 2025</time></p>
+              <h3>Inference-Time Scaling for 3D Diffusion Models</h3>
+              <p>Improved 3D mesh generation from 2D images with adaptive Best-of-N sampling and a Gemini verifier.</p>
+              <span class="entry-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
 
-				<!-- Main -->
-					<div id="main">
+        <article class="project-card">
+          <a class="project-link" href="Broad-IBD-Challenge.html">
+            <div class="project-image">
+              <img src="images/gene_expression.png" alt="" width="774" height="529" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">Spatial genomics · Jan 2025</p>
+              <h3>Broad IBD Challenge</h3>
+              <p>Predicted spatial gene expression from routine pathology images and nearby tissue measurements.</p>
+              <span class="entry-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
 
-						<!-- Featured Post -->
-							<article class="post featured">
-								<header class="major">
-									<!-- <span class="date">Decemer, 2024</span> -->
-									<!-- <h1><a href="#">Introduction</a></h2> -->
-									<p>Hi! I’m Tessa Everett, a student at MIT pursuing a B.S. in Artificial Intelligence and Decision-Making, 
-										graduating in May 2026. I have a passion for applying machine learning and optimization techniques to solve complex,
-										 impactful problems ranging from biological contexts to logistics optimization, real-time data analysis, and enhancing 
-										 user experiences through innovative AI solutions. My work has included developing computer vision pipelines for object detection, 
-										 optimizing machine learning models, and transitioning workflows to scalable cloud platforms like AWS.
-										
-									</p>
-								</header>
-								<a href="#" class="image main reduced-size">
-								<img src="images/dome2.png" alt="MIT dome" />
-								</a>
-							</article>
+        <article class="project-card">
+          <a class="project-link" href="YOLO_project.html">
+            <div class="project-image">
+              <img src="images/YOLO_cover.png" alt="" width="700" height="470" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">Computer vision · Summer 2024</p>
+              <h3>YOLO Object Detection</h3>
+              <p>Trained detection and segmentation models, handled class imbalance, and moved training workflows to AWS.</p>
+              <span class="entry-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
 
-						<!-- Posts -->
-					
+        <article class="project-card">
+          <a class="project-link" href="PokerBot_2024.html">
+            <div class="project-image">
+              <img src="images/pokerbots.png" alt="" width="1200" height="630" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">Game theory · Jan 2024</p>
+              <h3>MIT PokerBots</h3>
+              <p>Built a Python bot for auction hold’em using game theory and statistical analysis.</p>
+              <span class="entry-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
 
-							<section id="projects" class="posts">
-								<article class = "project-card">
-									<header>
-										<span class="date">Spring 2025</span>
-										<h2><a href="Inference.html">Inference-Time Scaling<br />for 3D Diffusion Models
-											<div class="overlay">Read More</div>
-										</a></h2>
-									</header>
-									<a href="Inference.html" class="image fit project-card">
-										<img src="images/architectre1.jpg" alt="Architecture diagram" />
-										<div class="overlay"></div>
-									</a>
-									<p>
-										We proposed a compute-efficient algorithm to improve 3D mesh generation from 2D images
-										using inference-time scaling. By integrating adaptive Best-of-N sampling and a multimodal
-										LLM verifier (Gemini), we boost output quality without retraining. Evaluated on 145 objects
-										from the Objaverse-XL dataset, our method showed measurable gains across all 2D perceptual
-										metrics.
-									</p>
-									<ul class="actions special">
-										<li><a href="Inference.html" class="button">View Project</a></li>
-									</ul>
-								</article>
-
-								<article class = "project-card">
-									<header>
-										<span class="date">Fall 2025</span>
-										<h2><a href="protein_function.html">Protein Function Prediction
-											<div class="overlay">Read More</div>
-										</a></h2>
-									</header>
-									<a href="protein_function.html" class="image fit project-card">
-										<img src="images/protein_architecture.png" alt="Architecture diagram" />
-										<div class="overlay"></div>
-									</a>
-									<p>
-										As part of the Critical Assessment of Function Annotation (CAFA) challenge, our team developed a novel protein function prediction model. Concatenating embeddings from multiple PLMs, we trained MLPs to predict Gene Ontology Terms, exploring how dataset splits and hierarchy enforcement impact performance. 
-									</p>
-									<ul class="actions special">
-										<li><a href="protein_function.html" class="button">View Project</a></li>
-									</ul>
-								</article>
-
-								<article class="project-card">
-									<header>
-										<span class="date">January 2025</span>
-										<h2><a href="Broad-IBD-Challenge.html">Broad IBD Challenge<br />
-										<div class="overlay">Read More</div>
-										</a></h2>
-									</header>
-									<a href="Broad-IBD-Challenge.html" class="image fit project-card">
-										<img src="images/gene_expression.png" alt="" />
-										<div class="overlay"></div>
-									</a>
-									<p>In the Autoimmune Disease Machine Learning Challenge organized by the Eric and Wendy Schmidt Center at the Broad Institute and partners, our team focused on Crunch 1, 
-										where the task was to predict spatial transcriptomics profiles from routine H&E pathology images. Specifically, we aimed to “inpaint” held-out patches of Xenium spatial
-										 transcriptomics data by leveraging the surrounding tissue’s matched H&E images and existing spatial transcriptomic ...
-											</p>
-									<ul class="actions special">
-										<li><a href="Broad-IBD-Challenge.html" class="button">View Project</a></li>
-									</ul>
-								</article>
-								<article class="project-card">
-									<header>
-										<span class="date">Summer 2024</span>
-										<h2><a href="YOLO_project.html">YOLO Object Detection<br />
-										<div class="overlay"></div>
-										</a></h2>
-									</header>
-									<a href="YOLO_project.html" class="image fit project-card">
-										<img src="images/YOLO_cover.png" alt="" />
-										<div class="overlay"></div>
-									</a>
-									<header>
-										<a href="YOLO_project.html">
-										<h2>
-										<div class="overlay">Read More</div>
-										</h2>
-										</a>
-									</header>
-									<p> In my Summer 2024 internship, I used YOLOv8 and YOLOv10 to train object detection and object segmentation models. I labeled images using MakeSenese
-										AI and trained the YOLO models in AWS. During this project, I built different methods to adress class imbalance, utilizing under and oversampling methods, 
-										preprocessing, and splitting datasets. Addtionaly, I aided in the transition from local training to cloud-based training ... </p>
-									<ul class="actions special">
-										<li><a href="YOLO_project.html" class="button">View Project</a></li>
-									</ul>
-								</article>
-								<article class="project-card">
-									<header>
-										<span class="date">January 2024</span>
-										<h2><a href="PokerBot_2024.html">MIT PokerBots<br />
-										<div class="overlay">Read More</div>
-										</a></h2>
-									</header>
-									<a href="PokerBot_2024.html" class="image fit project-card">
-										<img src="images/pokerbots.png" alt="" />
-										<div class="overlay"></div>
-									</a>
-									<p>I participated in MIT's 2024 PokerBot Competition, where my partner and I spent a month
-										designing, implementing, and testing a Python pokerbot to play the 2024 auction hold'em variation. 
-										During this month of dedicated work, I focussed on project-based coding and strategy development. 
-										I enjoyed delving deep into game theory, ultimately building a bot that relied on statistical analysis
-										and studied poker theory. </p>
-									<ul class="actions special">
-										<li><a href="PokerBot_2024.html" class="button">View Project</a></li>
-									</ul>
-								</article>
-								
-								
-						
-							</section>
-
-						<!-- Footer -->
-							<!-- <footer>
-								<div class="pagination">
-									<!--<a href="#" class="previous">Prev</a>-->
-									<!-- <a href="#" class="page active">1</a>
-									<a href="#" class="page">2</a>
-									<a href="#" class="page">3</a>
-									<span class="extra">&hellip;</span>
-									<a href="#" class="page">8</a>
-									<a href="#" class="page">9</a>
-									<a href="#" class="page">10</a>
-									<a href="#" class="next">Next</a>
-								</div>
-							</footer> --> 
-
-					<!-- </div> -->
-
-				<!-- Footer -->
-					<footer id="footer">
-					
-							<section class="alt">
-								<h3>Address</h3>
-								<p style="text-align: center;"> Cambridge, MA<br />
-								</p>
-							</section> 
-							<!-- <section>
-								<h3>Phone</h3>
-								<p><a href="#">(000) 000-0000</a></p>
-							</section>  -->
-							<section>
-								<h3>Email</h3>
-								<p style="text-align: center;"><a href="#">tjeveret@mit.edu</a></p>
-							</section>
-							<section>
-								<h3>Social</h3>
-								<ul class="icons alt">
-									<li><a href="https://www.linkedin.com/in/tessa-everett/" class="icon brands alt fa-linkedin-in"><span class="label">Twitter</span></a></li>
-									<li><a href="https://github.com/tjeverett1" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-							
-						</section>
-					</footer>
-
-				<!-- Copyright -->
-					<!-- <div id="copyright">
-						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-					</div> -->
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+  <footer class="site-footer shell">
+    <div class="footer-inner">
+      <p>Tessa Everett</p>
+      <ul class="social-links" aria-label="Social links">
+        <li><a href="https://www.linkedin.com/in/tessa-everett/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/tjeverett1">GitHub <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
 </html>

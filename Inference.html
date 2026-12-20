@@ -1,132 +1,89 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>YOLO Project</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Inference-Time Scaling for 3D Diffusion Models | Tessa Everett</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html">
+        <span class="monogram" aria-hidden="true">TE</span>
+        <span>Tessa Everett</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html#writing">Writing</a>
+        <a href="index.html#projects">Projects</a>
+      </nav>
+      <a class="profile-link" href="https://www.linkedin.com/in/tessa-everett/">LinkedIn <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+  <main id="main" class="shell article-shell">
+    <a class="back-link" href="index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow"><time datetime="2025-06-20">June 20, 2025</time></p>
+        <h1>Inference-Time Scaling for 3D Diffusion Models</h1>
+        <div class="article-actions">
+          <a class="button" href="images/Inference-Time%20Scaling%20for%203-D%20Diffusion%20Models.pdf" download>Download paper (PDF)</a>
+        </div>
+      </header>
+      <div class="article-content">
+        <p>
+          3D diffusion models have become a powerful tool for generating high-quality meshes from 2D
+          images—but even state-of-the-art models like InstantMesh still suffer from artifacts, perspective
+          errors, and poor detail in generated outputs. In this project, we developed an inference-time
+          scaling algorithm that enhances the quality of 3D generations without retraining the model. Our
+          method draws inspiration from similar techniques used to improve large language models at inference
+          time.
+        </p>
 
-				<!-- Header -->
-					<header id="header">
-						<a href="index.html" class="logo">Main Page</a>
-					</header>
+        <figure class="article-figure">
+          <img src="images/architectre1.jpg" width="1884" height="934" alt="Architecture of the adaptive sampling and grading pipeline">
+        </figure>
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li><a href="index.html">Main</a></li>
-							<li class="active"><a href="index.html#projects">Projects</a></li>
-						</ul>
-						<ul class="icons">
-							<li><a href="https://www.linkedin.com/in/tessa-everett/" class="icon brands fa-linkedin-in"><span class="label">linkedin</span></a></li>
-							<li><a href="https://github.com/tjeverett1" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
+        <p>
+          We proposed an <strong>Adaptive Best-of-N</strong> sampling strategy that dynamically selects the
+          best output from multiple diffusion attempts using a <strong>multimodal LLM grader</strong>. This
+          grader—implemented using Gemini—scores candidate multiview outputs based on consistency with the
+          input image, aesthetic quality, and internal coherence across views. Our algorithm allocates more
+          compute to harder cases (where outputs initially score poorly), while short-circuiting early when
+          high-quality results are detected.
+        </p>
 
-				<div id="main">
+        <figure class="article-figure">
+          <img src="images/experiment.png" width="2616" height="1132" alt="Experiment diagram" loading="lazy">
+        </figure>
 
-				<!-- Post -->
-				<section class="post">
-					<span class="date">Spring 2025</span>
-					<header class="minor">
-					<h1 style="margin-bottom: 0.5em;">
-						Inference-Time Scaling for 3D Diffusion Models
-					</h1>
-					<div style="display: flex; gap: 0.75em; flex-wrap: wrap;">
-						<a href="index.html#projects" class="button small">Back</a>
-						<a href="images/Inference-Time Scaling for 3-D Diffusion Models.pdf" class="button small icon solid fa-download" download>
-						Download Paper
-						</a>
-					</div>
-					</header>
-					<a href="#" class="image main">
-					<img src="images/architectre1.jpg" alt="Architecture diagram" />
-					</a>
-					
-					<p>
-					3D diffusion models have become a powerful tool for generating high-quality meshes from 2D images—
-					but even state-of-the-art models like InstantMesh still suffer from artifacts, perspective errors,
-					and poor detail in generated outputs. In this project, we developed an inference-time scaling algorithm
-					that enhances the quality of 3D generations without retraining the model. Our method draws inspiration
-					from similar techniques used to improve large language models at inference time.
-					</p>
+        <p>
+          We evaluated our approach on 145 objects sampled from the Objaverse-XL dataset, comparing the
+          original InstantMesh model with our scaled version. Our inference-time scaled model achieved
+          significant improvements across all 2D perceptual metrics (PSNR, SSIM, LPIPS, and F-Score),
+          producing cleaner, more consistent reconstructions. Notably, these improvements were achieved
+          without modifying or retraining the diffusion backbone—highlighting inference-time scaling as a
+          compute-efficient way to boost quality in 3D generative pipelines.
+        </p>
 
-					<p>
-					We proposed an <strong>Adaptive Best-of-N</strong> sampling strategy that dynamically selects the best
-					output from multiple diffusion attempts using a <strong>multimodal LLM grader</strong>. This grader—
-					implemented using Gemini—scores candidate multiview outputs based on consistency with the input image,
-					aesthetic quality, and internal coherence across views. Our algorithm allocates more compute to harder
-					cases (where outputs initially score poorly), while short-circuiting early when high-quality results are detected.
-					</p>
+        <figure class="article-figure">
+          <img src="images/multiview.jpg" width="1082" height="1980" alt="Multiview comparison" loading="lazy">
+        </figure>
+      </div>
+    </article>
+  </main>
 
-					<a href="#" class="image main">
-					<img src="images/experiment.png" alt="Experiment diagram" />
-					</a>
-
-					<p>
-					We evaluated our approach on 145 objects sampled from the Objaverse-XL dataset, comparing the original
-					InstantMesh model with our scaled version. Our inference-time scaled model achieved significant improvements
-					across all 2D perceptual metrics (PSNR, SSIM, LPIPS, and F-Score), producing cleaner, more consistent reconstructions.
-					Notably, these improvements were achieved without modifying or retraining the diffusion backbone—highlighting
-					inference-time scaling as a compute-efficient way to boost quality in 3D generative pipelines.
-					</p>
-
-					<a href="#" class="image main">
-					<img src="images/multiview.jpg" alt="Multiview comparison" />
-					</a>
-				</section>
-
-				</div>
-
-				<!-- Footer -->
-				<footer id="footer">
-				
-						<section class="alt">
-							<h3 style ="text-align: center">Address</h3>
-							<p style="text-align: center;"> Cambridge, MA<br />
-							</p>
-						</section> 
-						
-						<section>
-							<h3 style ="text-align: center">Email</h3>
-							<p style="text-align: center;"><a href="#">tjeveret@mit.edu</a></p>
-						</section>
-						<section>
-							<h3 style ="text-align: center">Social</h3>
-							<ul class="icons alt" style ="text-align: center">
-								<li><a href="https://www.linkedin.com/in/tessa-everett/" class="icon brands alt fa-linkedin-in"><span class="label">Twitter</span></a></li>
-								<li><a href="https://github.com/tjeverett1" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-							</ul>
-						
-					</section>
-				</footer>
-
-				<!-- Copyright -->
-					<!-- <div id="copyright">
-						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-					</div> -->
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+  <footer class="site-footer shell">
+    <div class="footer-inner">
+      <p>Tessa Everett</p>
+      <ul class="social-links" aria-label="Social links">
+        <li><a href="https://www.linkedin.com/in/tessa-everett/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/tjeverett1">GitHub <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
 </html>
