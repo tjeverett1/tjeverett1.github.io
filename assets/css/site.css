@@ -480,6 +480,7 @@ a:focus-visible { outline: 2px solid #497447; outline-offset: 4px; }
 }
 
 .article-figure img { width: 100%; height: auto; }
+.article-figure figcaption { margin-top: .6rem; color: var(--muted); font-size: .86rem; }
 .article-figure:first-child { margin-top: 0; }
 
 @media (max-width: 58rem) {
